@@ -365,3 +365,87 @@ https://t.me/lojaps4ehpit
 **EHP INFOTEC — INFORMACAO E TECNOLOGIA**
 
 **BRASIL**
+
+
+-----------
+EHPIT V 1.O3
+-----------
+
+
+🧡 EHPIT PS4 — VERSÃO 1.03
+
+Aplicativo independente para PlayStation 4, desenvolvido por EHP INFOTEC.
+
+📌 Sobre o projeto
+
+O EHPIT PS4 é um aplicativo independente desenvolvido para oferecer uma interface organizada, ferramentas adicionais e recursos de gerenciamento de conteúdo no PlayStation 4.
+
+O projeto reúne diferentes categorias de conteúdo, informações, funcionalidades e recursos de acesso por meio de uma interface própria.
+
+⚙️ Recursos e funcionalidades
+
+Catálogo organizado: separação de conteúdos por categorias para facilitar a navegação.
+
+Gerenciamento de conteúdo: organização e acesso a diferentes tipos de arquivos e recursos.
+
+BGFT: integração com o método de gerenciamento de transferências.
+
+ORBISWEB: recurso de acesso e transferência por meio de interface web.
+
+PS4 DOWNLOAD MANAGER (PS4DM): integração com ferramenta de gerenciamento de downloads.
+
+Utilitários: ferramentas e funcionalidades adicionais.
+
+Emuladores e conteúdos retrô: categorias organizadas para facilitar a navegação.
+
+Sistema de licenciamento: gerenciamento de ativação e validação de acesso.
+
+Controle de versões: verificação de compatibilidade e disponibilidade das versões do aplicativo.
+
+🎮 Interface
+
+O aplicativo possui interface própria, navegação por controle do PS4, categorias organizadas e suporte a diferentes idiomas.
+
+🔐 Controle e segurança
+
+O projeto utiliza mecanismos próprios de validação, identificação de instalação e comunicação com os serviços associados.
+
+As funcionalidades podem variar conforme a versão instalada e a disponibilidade dos serviços.
+
+📋 Informações do projeto
+
+Nome: EHPIT PS4
+
+Versão: 1.03
+
+Plataforma: PlayStation 4
+
+Desenvolvimento: EHP INFOTEC
+
+Distribuição: Gratuita
+
+Categoria: Aplicativo independente e ferramentas para PS4
+
+📝 Histórico de atualizações
+
+Consulte o histórico de alterações e melhorias:
+
+https://docs.google.com/spreadsheets/d/1LsxIUH2ZB9O0_N0Ma1kyfQsumxHxjuhFua17QxmlmMM/edit?usp=drive_link
+
+📢 Comunidade e novidades
+
+Acompanhe informações, atualizações e comunicados do projeto:
+
+https://t.me/lojaps4ehpit
+
+🧡 Apoie o desenvolvimento
+
+Se desejar contribuir voluntariamente com a continuidade do projeto, utilize um dos links abaixo:
+
+https://widget.livepix.gg/embed/ae59f996-6e19-4030-982b-fec5f47f3f79
+
+https://widget.livepix.gg/embed/1775f7f4-3fe4-404e-94c9-d22b894afe70
+
+https://widget.livepix.gg/embed/23851aa0-3f88-495e-b166-75891f52d067
+
+EHP INFOTEC — Desenvolvimento independente para PlayStation 4.
